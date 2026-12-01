@@ -582,8 +582,8 @@ issue_status:
   branch: main
 - number: 311
   owner: philiplopezjr
-  ok: false
-  status_oneline: Issue appears closed
+  ok: true
+  status_oneline: OK
   branch: main
 - number: 312
   owner: zhenyuyuan0916
